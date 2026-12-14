@@ -203,7 +203,6 @@
 - [springboot](#springboot)
 - [sql](#sql)
 - [sqlite](#sqlite)
-- [static-site-generator](#static-site-generator)
 - [statistics](#statistics)
 - [support](#support)
 - [svelte](#svelte)
@@ -866,13 +865,14 @@
 
 ## docker 
 
+- [vavallee/bindery](https://github.com/vavallee/bindery) - Self-hosted ebook and audiobook manager: follows authors, searches Usenet and torrent indexers, imports to Calibre and Audiobookshelf. A Readarr alternative.
 - [DonPablo1010/melodious-web-gateway](https://github.com/DonPablo1010/melodious-web-gateway) - Docker distribution of the Melodious Web Gateway for Harmony Hub. Multi-client browser remote, automated builds and easy deployment.
 - [nichtlegacy/foyer](https://github.com/nichtlegacy/foyer) - Self-hosted onboarding and wiki for the people you share your Plex server with.
 - [hononeko/miru](https://github.com/hononeko/miru) - Fast, security-hardened media server monitor, live stream tracker, playback history & library analytics for Plex, Jellyfin, and Silo (Tautulli alternative) — Kotlin/Ktor + SvelteKit PWA
 - [biolend83/tubehaus](https://github.com/biolend83/tubehaus) - A private YouTube client: self-hosted web version (one docker compose) and native apps for Android, Windows, macOS, Linux and iPad/iPhone. No Google account, no tracking. Not affiliated with YouTube o
 - [Silo-Server/silo-server](https://github.com/Silo-Server/silo-server) - Self-hosted media streaming server with a Go backend, React web UI, Docker deployment, transcoding, and Jellyfin-compatible APIs.
 - [hanzydev/Fileship](https://github.com/hanzydev/Fileship) - Your own ShareX server and file cloud: a native Windows app, File Explorer sync, AI search that runs on your server and a browser extension.
-- [gibz104/SpoolmanSync](https://github.com/gibz104/SpoolmanSync) - Automatic filament tracking for Bambu Lab printers with Spoolman via Home Assistant. Web UI for spool assignment, QR scanning, and usage tracking. Bundled HA option w/ no YAML required!
+- [gibz104/SpoolmanSync](https://github.com/gibz104/SpoolmanSync) - Automatic filament tracking for Bambu Lab AMS and Creality CFS printers with Spoolman and Home Assistant. Assign spools with QR, NFC, or RFID. Monitor humidity, drying, and runout alerts in a web UI. 
 - [Syntax3rror404/kubedactyl](https://github.com/Syntax3rror404/kubedactyl) - The missing game server web management interface for Kubernetes. Runs Pterodactyl and Pelican eggs as pods, one container, no database. Go + React + Vite.
 - [tess1o/geopulse](https://github.com/tess1o/geopulse) - A self-hosted location timeline platform and Google Timeline alternative. Lightweight, features automatic trip detection, rich analytics, and Immich integration.
 - [wolffcatskyy/crowdsec-blocklist-import](https://github.com/wolffcatskyy/crowdsec-blocklist-import) - 10-20x more blocks for your CrowdSec bouncers — 120k+ IPs from 32 free threat feeds
@@ -1176,6 +1176,7 @@
 
 ## fastapi 
 
+- [pixxelhoff/PixxelSpool](https://github.com/pixxelhoff/PixxelSpool) - Self-hosted companion for Bambu Lab printers: filament storage with NFC, AMS sync, print archive with 3D preview and printer control. No cloud. Runs on Home Assistant, Raspberry Pi, Docker, Mac and Wi
 - [soggy8/musikat](https://github.com/soggy8/musikat) - 🎵 Search Spotify and download music from YouTube to your Navidrome server with automatic metadata tagging
 
 ## finance 
@@ -1284,6 +1285,7 @@
 
 ## go 
 
+- [vavallee/bindery](https://github.com/vavallee/bindery) - Self-hosted ebook and audiobook manager: follows authors, searches Usenet and torrent indexers, imports to Calibre and Audiobookshelf. A Readarr alternative.
 - [gnacho/netpulse](https://github.com/gnacho/netpulse) - PWA dashboard for monitoring OpenWrt/GL.iNet home networks: fleet status, per-router health, devices, WireGuard peers, AdGuard Home stats and alerts in real time (SSE). Go backend + React 19 frontend,
 - [clyso/chorus](https://github.com/clyso/chorus) - s3 multi provider data lifecycle management
 - [donetick/donetick](https://github.com/donetick/donetick) - Donetick an open-source, user-friendly app for managing tasks and chores, featuring customizable options to help you and others stay organized
@@ -1591,6 +1593,7 @@
 
 ## home-assistant 
 
+- [pixxelhoff/PixxelSpool](https://github.com/pixxelhoff/PixxelSpool) - Self-hosted companion for Bambu Lab printers: filament storage with NFC, AMS sync, print archive with 3D preview and printer control. No cloud. Runs on Home Assistant, Raspberry Pi, Docker, Mac and Wi
 - [johnkily/ha-blueprints](https://github.com/johnkily/ha-blueprints) - One-click Home Assistant blueprints and dashboard cards: doorbell, waste collection, wake-up light, presence simulation, Zigbee watchdog, robot vacuum and more. Tested on a fresh install. Guides in En
 - [mhoogenbosch/ha-pipup](https://github.com/mhoogenbosch/ha-pipup) - Home Assistant integration for PiPup (fork): show camera streams and notifications on Android TV for as long as you want
 - [ruudmens/home-assistant-dashboard](https://github.com/ruudmens/home-assistant-dashboard) - Modern Home Assistant dashboard for Shelly WallDisplay
@@ -1609,6 +1612,7 @@
 - [sylvertom/kiosk-satellite-dashboard](https://github.com/sylvertom/kiosk-satellite-dashboard) - Home Assistant dashboard for Echo Show and Echo Spot running Kiosk Satellite. Plain HTML, CSS and JavaScript.
 - [jmcollin78/solar_optimizer](https://github.com/jmcollin78/solar_optimizer) - The Solar Optimizer integration for Home Assistant starts and stops your equipments depending on the Solar net production
 - [AlexSantini10/ventwise](https://github.com/AlexSantini10/ventwise) - Weather-aware window ventilation and indoor-comfort recommendations for Home Assistant.
+- [schlambos/harmony-hub-control](https://github.com/schlambos/harmony-hub-control) - Melodious: local control for the Logitech Harmony Hub and remotes, with no Logitech cloud or account. Two-way Home Assistant, desktop Setup Wizard, Android and iOS apps.
 - [HA-Update-Manager/ha-update-manager](https://github.com/HA-Update-Manager/ha-update-manager) - A smarter way to keep track of and manage updates within Home Assistant.
 - [Gamer92000/echo-dot-assist](https://github.com/Gamer92000/echo-dot-assist) - Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome
 - [thlucas1/homeassistantcomponent_spotifyplus](https://github.com/thlucas1/homeassistantcomponent_spotifyplus) - Home Assistant integration for Spotify Player control, services, and soundtouchplus integration support.
@@ -1617,7 +1621,7 @@
 - [R91g/arotherm-genia-ebusd](https://github.com/R91g/arotherm-genia-ebusd) - Home Assistant custom integration for Vaillant aroTHERM plus & Saunier Duval GeniaAir heat pumps via local eBUSd (zero cloud, collision-free)
 - [Sturmi77/heatpump-hydraulic-card](https://github.com/Sturmi77/heatpump-hydraulic-card) - Animated hydraulic schematic card for heat pumps in Home Assistant – power sources, diverter valve, tanks, heating circuit. Zero-config presets for Lambda, Viessmann, Vaillant, Bosch/Buderus (EMS-ESP)
 - [frenck/spook](https://github.com/frenck/spook) - A scary 👻 powerful toolbox 🧰 for Home Assistant 🏡
-- [gibz104/SpoolmanSync](https://github.com/gibz104/SpoolmanSync) - Automatic filament tracking for Bambu Lab printers with Spoolman via Home Assistant. Web UI for spool assignment, QR scanning, and usage tracking. Bundled HA option w/ no YAML required!
+- [gibz104/SpoolmanSync](https://github.com/gibz104/SpoolmanSync) - Automatic filament tracking for Bambu Lab AMS and Creality CFS printers with Spoolman and Home Assistant. Assign spools with QR, NFC, or RFID. Monitor humidity, drying, and runout alerts in a web UI. 
 - [Trooped/QuickBars](https://github.com/Trooped/QuickBars) - The Official QuickBars for Home Assistant Repository
 - [Mincka/spotcast](https://github.com/Mincka/spotcast) - Start and transfer Spotify playback on idle Chromecast and Connect devices, on top of the official Home Assistant Spotify integration.
 - [jxlarrea/voice-satellite-card-llm-tools](https://github.com/jxlarrea/voice-satellite-card-llm-tools) - LLM tools for Home Assistant that extends Voice Satellite with weather, financial, image and video search capabilities. Provides tools that conversation agents (OpenAI, Google Generative AI, Anthropic
@@ -2343,7 +2347,6 @@
 ## nextjs 
 
 - [nichtlegacy/foyer](https://github.com/nichtlegacy/foyer) - Self-hosted onboarding and wiki for the people you share your Plex server with.
-- [gibz104/SpoolmanSync](https://github.com/gibz104/SpoolmanSync) - Automatic filament tracking for Bambu Lab printers with Spoolman via Home Assistant. Web UI for spool assignment, QR scanning, and usage tracking. Bundled HA option w/ no YAML required!
 - [jeremiaa/magic-frame](https://github.com/jeremiaa/magic-frame) - Self-hosted home display — part photo frame, part family board, part Home Assistant dashboard. Drag-&-drop, live sync, Immich wallpapers. No cloud.
 - [Skyfay/DBackup](https://github.com/Skyfay/DBackup) - Self-hosted backup automation for databases and files. Supports MySQL, PostgreSQL, MongoDB, MSSQL, Redis, Valkey, MariaDB, SQLite & Firebird, plus full directory backups with incremental snapshots. En
 - [onyx-dot-app/onyx](https://github.com/onyx-dot-app/onyx) - Open Source AI Platform - AI Chat with advanced features that works with every LLM
@@ -2437,7 +2440,7 @@
 
 - [rleeon/hoard](https://github.com/rleeon/hoard) - Free Automatic, versioned game save backup and sync for Windows, Linux, macOS, SteamOS, Brazzite.... Auto-detects 22,000+ games and any emulator. Use Hoard One Cloud, or self-host with no Hoard One ac
 - [jez500/pricebuddy](https://github.com/jez500/pricebuddy) - A self hostable app that tracks prices and sends you notifications when prices match your preferences
-- [hieunc229/mailflare](https://github.com/hieunc229/mailflare) - Email and Workspace, open-source for Professionals and Teams
+- [coworkinc/mailflare](https://github.com/coworkinc/mailflare) - Email and Workspace, open-source for Professionals and Teams
 - [Skyfay/DBackup](https://github.com/Skyfay/DBackup) - Self-hosted backup automation for databases and files. Supports MySQL, PostgreSQL, MongoDB, MSSQL, Redis, Valkey, MariaDB, SQLite & Firebird, plus full directory backups with incremental snapshots. En
 - [AtalayaLabs/OxiCloud](https://github.com/AtalayaLabs/OxiCloud) - ☁️ Ultra-fast, secure & lightweight self-hosted cloud storage — your files, photos, calendars & contacts, all in one place. Built in Rust.
 - [PatchMon/PatchMon](https://github.com/PatchMon/PatchMon) - Linux Patch Management & Automation Platform
@@ -2511,7 +2514,6 @@
 - [zariel/cleanrr](https://github.com/zariel/cleanrr) - 
 - [majorminorlabs/hermes-voice](https://github.com/majorminorlabs/hermes-voice) - Talk to a Hermes Agent profile through Home Assistant Assist
 - [Ripthulhu/harmony-hub-root](https://github.com/Ripthulhu/harmony-hub-root) - Gets root access on a harmony hub and installs dropbear
-- [schlambos/harmony-hub-control](https://github.com/schlambos/harmony-hub-control) - Local control for the Logitech Harmony Hub and its remotes, connected to Home Assistant in both directions. No Logitech app, account or cloud.
 - [joklee/ha_daikin_altherma4_modbus](https://github.com/joklee/ha_daikin_altherma4_modbus) - Home Assistant Integration for Daikin Altherma 4 with modbus
 - [toniebox-reverse-engineering/tonies-json](https://github.com/toniebox-reverse-engineering/tonies-json) - Database of (all) Tonies and its metadata to identify it
 - [NickM-27/VoiceAssistant](https://github.com/NickM-27/VoiceAssistant) - A collection of my current config and optimizations for running HomeAssistant voice assistant
@@ -3251,6 +3253,7 @@
 
 ## productivity 
 
+- [dongdongbh/Mindwtr](https://github.com/dongdongbh/Mindwtr) - Get tasks and ideas out of your head. A free GTD to-do app for desktop and mobile. Works offline, no account needed
 - [Sathvik-Rao/ClipCascade](https://github.com/Sathvik-Rao/ClipCascade) - ClipCascade is a lightweight utility that automatically syncs the clipboard across devices, no key press required.
 - [kubewall/kubewall](https://github.com/kubewall/kubewall) - kubewall - Kubernetes Dashboard for Multi-Cluster Management Real-Time, Self-Hosted, Single Binary, AI-powered. Manage, monitor & debug K8s clusters in your browser, no cloud, no agents.
 - [kubero-dev/kubero](https://github.com/kubero-dev/kubero) - A free and self-hosted PaaS alternative to Heroku / Netlify / Coolify / Vercel / Dokku / Portainer running on Kubernetes
@@ -3355,6 +3358,7 @@
 
 ## raspberry-pi 
 
+- [pixxelhoff/PixxelSpool](https://github.com/pixxelhoff/PixxelSpool) - Self-hosted companion for Bambu Lab printers: filament storage with NFC, AMS sync, print archive with 3D preview and printer control. No cloud. Runs on Home Assistant, Raspberry Pi, Docker, Mac and Wi
 - [getumbrel/umbrel](https://github.com/getumbrel/umbrel) - An elegant home server OS. Run AI agents, store your files, backup your photos, and do more with over 300 apps in the Umbrel App Store.
 - [wahyd4/aria2-ariang-docker](https://github.com/wahyd4/aria2-ariang-docker) - The Docker image for Aria2 + AriaNg + File Browser + Rclone
 - [hwdsl2/docker-ipsec-vpn-server](https://github.com/hwdsl2/docker-ipsec-vpn-server) - Docker image to run an IPsec VPN server, with IPsec/L2TP, Cisco IPsec and IKEv2. Auto-generates server config and supports VPN client setup on Linux, Windows, macOS, iOS and Android.
@@ -3367,6 +3371,7 @@
 
 ## react 
 
+- [vavallee/bindery](https://github.com/vavallee/bindery) - Self-hosted ebook and audiobook manager: follows authors, searches Usenet and torrent indexers, imports to Calibre and Audiobookshelf. A Readarr alternative.
 - [gnacho/netpulse](https://github.com/gnacho/netpulse) - PWA dashboard for monitoring OpenWrt/GL.iNet home networks: fleet status, per-router health, devices, WireGuard peers, AdGuard Home stats and alerts in real time (SSE). Go backend + React 19 frontend,
 - [Silo-Server/silo-server](https://github.com/Silo-Server/silo-server) - Self-hosted media streaming server with a Go backend, React web UI, Docker deployment, transcoding, and Jellyfin-compatible APIs.
 - [Syntax3rror404/kubedactyl](https://github.com/Syntax3rror404/kubedactyl) - The missing game server web management interface for Kubernetes. Runs Pterodactyl and Pelican eggs as pods, one container, no database. Go + React + Vite.
@@ -3571,6 +3576,8 @@
 
 ## self-hosted 
 
+- [pixxelhoff/PixxelSpool](https://github.com/pixxelhoff/PixxelSpool) - Self-hosted companion for Bambu Lab printers: filament storage with NFC, AMS sync, print archive with 3D preview and printer control. No cloud. Runs on Home Assistant, Raspberry Pi, Docker, Mac and Wi
+- [vavallee/bindery](https://github.com/vavallee/bindery) - Self-hosted ebook and audiobook manager: follows authors, searches Usenet and torrent indexers, imports to Calibre and Audiobookshelf. A Readarr alternative.
 - [DonPablo1010/melodious-web-gateway](https://github.com/DonPablo1010/melodious-web-gateway) - Docker distribution of the Melodious Web Gateway for Harmony Hub. Multi-client browser remote, automated builds and easy deployment.
 - [nichtlegacy/foyer](https://github.com/nichtlegacy/foyer) - Self-hosted onboarding and wiki for the people you share your Plex server with.
 - [hononeko/miru](https://github.com/hononeko/miru) - Fast, security-hardened media server monitor, live stream tracker, playback history & library analytics for Plex, Jellyfin, and Silo (Tautulli alternative) — Kotlin/Ktor + SvelteKit PWA
@@ -3582,6 +3589,7 @@
 - [Silo-Server/silo-server](https://github.com/Silo-Server/silo-server) - Self-hosted media streaming server with a Go backend, React web UI, Docker deployment, transcoding, and Jellyfin-compatible APIs.
 - [rleeon/hoard](https://github.com/rleeon/hoard) - Free Automatic, versioned game save backup and sync for Windows, Linux, macOS, SteamOS, Brazzite.... Auto-detects 22,000+ games and any emulator. Use Hoard One Cloud, or self-host with no Hoard One ac
 - [hanzydev/Fileship](https://github.com/hanzydev/Fileship) - Your own ShareX server and file cloud: a native Windows app, File Explorer sync, AI search that runs on your server and a browser extension.
+- [gibz104/SpoolmanSync](https://github.com/gibz104/SpoolmanSync) - Automatic filament tracking for Bambu Lab AMS and Creality CFS printers with Spoolman and Home Assistant. Assign spools with QR, NFC, or RFID. Monitor humidity, drying, and runout alerts in a web UI. 
 - [Syntax3rror404/kubedactyl](https://github.com/Syntax3rror404/kubedactyl) - The missing game server web management interface for Kubernetes. Runs Pterodactyl and Pelican eggs as pods, one container, no database. Go + React + Vite.
 - [Pouzor/homelable](https://github.com/Pouzor/homelable) - Self-hosted homelab infrastructure visualizer — interactive network diagram with live status monitoring
 - [jez500/pricebuddy](https://github.com/jez500/pricebuddy) - A self hostable app that tracks prices and sends you notifications when prices match your preferences
@@ -3808,10 +3816,6 @@
 - [mattn/go-sqlite3](https://github.com/mattn/go-sqlite3) - sqlite3 driver for go using database/sql
 - [WGDashboard/WGDashboard](https://github.com/WGDashboard/WGDashboard) - Simple dashboard for WireGuard VPN written in Python & Vue.js
 - [directus/directus](https://github.com/directus/directus) - The flexible backend for all your projects 🐰 Turn your DB into a headless CMS, admin panels, or apps with a custom UI, instant APIs, auth & more.
-
-## static-site-generator 
-
-- [mufeedvh/binserve](https://github.com/mufeedvh/binserve) - A fast production-ready static web server with TLS (HTTPS), routing, hot reloading, caching, templating, and security in a single-binary you can set up with zero code.
 
 ## statistics 
 
