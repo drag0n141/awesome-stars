@@ -289,6 +289,7 @@
 
 ## ai-agent 
 
+- [Giton22/kyllene](https://github.com/Giton22/kyllene) - Open-source Hermes Agent Android app (with Wear OS, Pebble, and Linux desktop). Chat, approve commands, and manage your self-hosted Hermes gateway.
 - [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) - The agent that grows with you
 - [siyuan-note/siyuan](https://github.com/siyuan-note/siyuan) - An open-source, privacy-first, self-hosted knowledge workspace where humans and AI agents work together 开源、隐私优先、自托管的知识工作空间，让人与智能体在此协作
 - [apache/casbin-gateway](https://github.com/apache/casbin-gateway) - See what every AI coding agent on your machine is doing, and whether the API behind it is the one you paid for. Claude Code, Codex, Cursor, Gemini CLI and more: one endpoint for 44 model vendors, A–F 
@@ -315,6 +316,7 @@
 
 ## android 
 
+- [Giton22/kyllene](https://github.com/Giton22/kyllene) - Open-source Hermes Agent Android app (with Wear OS, Pebble, and Linux desktop). Chat, approve commands, and manage your self-hosted Hermes gateway.
 - [biolend83/tubehaus](https://github.com/biolend83/tubehaus) - A private YouTube client. Try it now at tube.haus, or self-host it (one docker compose); native apps for Android, Windows, macOS, Linux and iPad/iPhone. No Google account, no tracking. Not affiliated 
 - [ZhFahim/anchor](https://github.com/ZhFahim/anchor) - Open-source, offline-first note-taking for Android, iOS and web. Self-hosted, private and synced across your devices.
 - [kota-zo/Orpheon](https://github.com/kota-zo/Orpheon) - 
@@ -359,6 +361,7 @@
 
 ## android-app 
 
+- [Giton22/kyllene](https://github.com/Giton22/kyllene) - Open-source Hermes Agent Android app (with Wear OS, Pebble, and Linux desktop). Chat, approve commands, and manage your self-hosted Hermes gateway.
 - [JohnnWi/homelab-project](https://github.com/JohnnWi/homelab-project) - Homelab App ios android
 - [x0b/rcx](https://github.com/x0b/rcx) - Rclone for Android
 - [rolandosborne/IndiView](https://github.com/rolandosborne/IndiView) - Take back control of your data with IndiView, an app for self-hosted digital identities on CoreDB nodes. Designed for Android and iOS, supports messaging and personalized content feeds.
@@ -548,7 +551,7 @@
 
 ## bitcoin 
 
-- [getumbrel/umbrel](https://github.com/getumbrel/umbrel) - An elegant home server OS. Run AI agents, store your files, backup your photos, and do more with over 300 apps in the Umbrel App Store.
+- [getumbrel/umbrel](https://github.com/getumbrel/umbrel) - An elegant home server OS. Run AI agents, store your files, backup your photos, and do more with over 400 apps in the Umbrel App Store.
 
 ## blockchain 
 
@@ -926,7 +929,7 @@
 - [coollabsio/coolify](https://github.com/coollabsio/coolify) - An open-source, self-hostable PaaS alternative to Vercel, Heroku & Netlify that lets you easily deploy static sites, databases, full-stack applications and 360+ one-click services on your own servers.
 - [favonia/cloudflare-ddns](https://github.com/favonia/cloudflare-ddns) - 🌟 A small, feature-rich, and robust Cloudflare DDNS updater
 - [glanceapp/glance](https://github.com/glanceapp/glance) - A self-hosted dashboard that puts all your feeds in one place
-- [getumbrel/umbrel](https://github.com/getumbrel/umbrel) - An elegant home server OS. Run AI agents, store your files, backup your photos, and do more with over 300 apps in the Umbrel App Store.
+- [getumbrel/umbrel](https://github.com/getumbrel/umbrel) - An elegant home server OS. Run AI agents, store your files, backup your photos, and do more with over 400 apps in the Umbrel App Store.
 - [xpipe-io/xpipe](https://github.com/xpipe-io/xpipe) - Access your entire server infrastructure from your local desktop
 - [giuseppe99barchetta/SuggestArr](https://github.com/giuseppe99barchetta/SuggestArr) - Automatically request movies, shows and anime from what you watch on Jellyfin, Plex or Emby, via Seerr, Radarr or Sonarr. Self-hosted.
 - [thomiceli/opengist](https://github.com/thomiceli/opengist) - Self-hosted pastebin powered by Git, open-source alternative to Github Gist.
@@ -1852,6 +1855,7 @@
 
 ## jetpack-compose 
 
+- [Giton22/kyllene](https://github.com/Giton22/kyllene) - Open-source Hermes Agent Android app (with Wear OS, Pebble, and Linux desktop). Chat, approve commands, and manage your self-hosted Hermes gateway.
 - [kota-zo/Orpheon](https://github.com/kota-zo/Orpheon) - 
 - [OuterTune/OuterTune](https://github.com/OuterTune/OuterTune) - A Material 3 Music Player for Android with local file & YouTube Music support. Forked from InnerTune
 - [wgtunnel/android](https://github.com/wgtunnel/android) - An advanced, open-source client for WireGuard and AmneziaWG on Android.
@@ -2447,6 +2451,7 @@
 
 ## open-source 
 
+- [Giton22/kyllene](https://github.com/Giton22/kyllene) - Open-source Hermes Agent Android app (with Wear OS, Pebble, and Linux desktop). Chat, approve commands, and manage your self-hosted Hermes gateway.
 - [rleeon/hoard](https://github.com/rleeon/hoard) - Free Automatic, versioned game save backup and sync for Windows, Linux, macOS, SteamOS, Brazzite.... Auto-detects 22,000+ games and any emulator. Use Hoard One Cloud, or self-host with no Hoard One ac
 - [ZhFahim/anchor](https://github.com/ZhFahim/anchor) - Open-source, offline-first note-taking for Android, iOS and web. Self-hosted, private and synced across your devices.
 - [jez500/pricebuddy](https://github.com/jez500/pricebuddy) - A self hostable app that tracks prices and sends you notifications when prices match your preferences
@@ -3371,7 +3376,7 @@
 ## raspberry-pi 
 
 - [pixxelhoff/PixxelSpool](https://github.com/pixxelhoff/PixxelSpool) - Self-hosted companion for Bambu Lab printers: filament storage with NFC, AMS sync, print archive with 3D preview and printer control. No cloud. Runs on Home Assistant, Raspberry Pi, Docker, Mac and Wi
-- [getumbrel/umbrel](https://github.com/getumbrel/umbrel) - An elegant home server OS. Run AI agents, store your files, backup your photos, and do more with over 300 apps in the Umbrel App Store.
+- [getumbrel/umbrel](https://github.com/getumbrel/umbrel) - An elegant home server OS. Run AI agents, store your files, backup your photos, and do more with over 400 apps in the Umbrel App Store.
 - [wahyd4/aria2-ariang-docker](https://github.com/wahyd4/aria2-ariang-docker) - The Docker image for Aria2 + AriaNg + File Browser + Rclone
 - [hwdsl2/docker-ipsec-vpn-server](https://github.com/hwdsl2/docker-ipsec-vpn-server) - Docker image to run an IPsec VPN server, with IPsec/L2TP, Cisco IPsec and IKEv2. Auto-generates server config and supports VPN client setup on Linux, Windows, macOS, iOS and Android.
 - [jacklul/pihole-updatelists](https://github.com/jacklul/pihole-updatelists) - Update Pi-hole's lists from remote sources easily
@@ -3417,7 +3422,6 @@
 ## react-native 
 
 - [connorgallopo/Tracearr](https://github.com/connorgallopo/Tracearr) - Real-time monitoring for Plex, Jellyfin, and Emby servers. Track streams, analyze playback, and detect account sharing from a single dashboard.
-- [Jellify-Music/App](https://github.com/Jellify-Music/App) - A cross-platform, free and open source music player for Jellyfin, powered by NitroUI
 - [zoriya/Kyoo](https://github.com/zoriya/Kyoo) - A portable and vast media library solution.
 - [karakeep-app/karakeep](https://github.com/karakeep-app/karakeep) - A self-hostable bookmark-everything app (links, notes and images) with AI-based automatic tagging and full text search
 - [linkwarden/linkwarden](https://github.com/linkwarden/linkwarden) - ⚡️⚡️⚡️ Self-hosted collaborative bookmark manager to collect, read, annotate, and fully preserve what matters, all in one place.
@@ -3587,6 +3591,7 @@
 
 ## self-hosted 
 
+- [Giton22/kyllene](https://github.com/Giton22/kyllene) - Open-source Hermes Agent Android app (with Wear OS, Pebble, and Linux desktop). Chat, approve commands, and manage your self-hosted Hermes gateway.
 - [pixxelhoff/PixxelSpool](https://github.com/pixxelhoff/PixxelSpool) - Self-hosted companion for Bambu Lab printers: filament storage with NFC, AMS sync, print archive with 3D preview and printer control. No cloud. Runs on Home Assistant, Raspberry Pi, Docker, Mac and Wi
 - [vavallee/bindery](https://github.com/vavallee/bindery) - Self-hosted ebook and audiobook manager: follows authors, searches Usenet and torrent indexers, imports to Calibre and Audiobookshelf. A Readarr alternative.
 - [DonPablo1010/melodious-web-gateway](https://github.com/DonPablo1010/melodious-web-gateway) - Docker distribution of the Melodious Web Gateway for Harmony Hub. Multi-client browser remote, automated builds and easy deployment.
@@ -3666,7 +3671,7 @@
 - [glanceapp/glance](https://github.com/glanceapp/glance) - A self-hosted dashboard that puts all your feeds in one place
 - [fosrl/pangolin](https://github.com/fosrl/pangolin) - Open-source reverse proxy and VPN replacement built on WireGuard®. Identity-aware, zero-trust access to private apps, servers, and AI models from anywhere, without opening ports.
 - [babybuddy/babybuddy](https://github.com/babybuddy/babybuddy) - A :baby: buddy to help caregivers track sleep, feedings, diaper changes, tummy time and more to learn about and predict baby's needs without (as much) guess work.
-- [getumbrel/umbrel](https://github.com/getumbrel/umbrel) - An elegant home server OS. Run AI agents, store your files, backup your photos, and do more with over 300 apps in the Umbrel App Store.
+- [getumbrel/umbrel](https://github.com/getumbrel/umbrel) - An elegant home server OS. Run AI agents, store your files, backup your photos, and do more with over 400 apps in the Umbrel App Store.
 - [Yooooomi/your_spotify](https://github.com/Yooooomi/your_spotify) - Self hosted Spotify tracking dashboard
 - [giuseppe99barchetta/SuggestArr](https://github.com/giuseppe99barchetta/SuggestArr) - Automatically request movies, shows and anime from what you watch on Jellyfin, Plex or Emby, via Seerr, Radarr or Sonarr. Self-hosted.
 - [thomiceli/opengist](https://github.com/thomiceli/opengist) - Self-hosted pastebin powered by Git, open-source alternative to Github Gist.
